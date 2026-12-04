@@ -1,6 +1,7 @@
 <div align="center" width="50">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
+<a href="https://github.com/sarvadnyaJawale"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=36BCF7FF&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Hello+Coders+%F0%9F%91%8B+I'm+Sarvadnya+Jawle;DevSecOps+Engineer+%40+Air+Arabia;CNCF+KubeAstronaut+%E2%98%B8%EF%B8%8F+All+5+K8s+Certs;Building+Security+Platforms+at+Scale" alt="Typing SVG" /></a>
+<br>
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=sarvadnyaJawale&style=flat&color=orange&label=PROFILE+VIEWS)
