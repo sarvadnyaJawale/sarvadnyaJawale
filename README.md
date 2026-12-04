@@ -1,3 +1,15 @@
+<div align="center">
+<h3><code>sarvadnyaJawale@github ~ $ whoami</code></h3>
+<table>
+  <tr>
+    <td valign="top"><img src="./ascii-portrait.svg" width="370" alt="ASCII portrait" /></td>
+    <td valign="top"><img src="./info-card.svg" width="490" alt="Info card" /></td>
+  </tr>
+</table>
+<h3><code>sarvadnyaJawale@github ~ $ ./contributions.sh</code></h3>
+<img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution graph" />
+</div>
+
 <div align="center" width="50">
 
 <a href="https://github.com/sarvadnyaJawale"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=36BCF7FF&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Hello+Coders+%F0%9F%91%8B+I'm+Sarvadnya+Jawle;DevSecOps+Engineer+%40+Air+Arabia;CNCF+KubeAstronaut+%E2%98%B8%EF%B8%8F+All+5+K8s+Certs;Building+Security+Platforms+at+Scale" alt="Typing SVG" /></a>

@@ -1,0 +1,21 @@
+{
+  "username": "sarvadnya",
+  "rows": [
+    ["host"],
+    ["kv", "Role", "DevSecOps Engineer"],
+    ["kv", "Org", "Air Arabia, Sharjah UAE"],
+    ["kv", "Certs", "CNCF KubeAstronaut (all 5 K8s)"],
+    ["gap"],
+    ["sec", "Stack"],
+    ["kv", "Security", "Falco, Trivy, Qualys, CrowdStrike"],
+    ["kv", "Cloud", "AWS, OCI, Azure"],
+    ["kv", "IaC", "Terraform, Helm, Argo CD"],
+    ["kv", "Languages", "Python, Bash, Groovy, HCL"],
+    ["gap"],
+    ["sec", "Impact"],
+    ["kv", "Findings", "27,000+ across 7 scanners"],
+    ["kv", "Fleet", "257 nodes, 2 OKE clusters"],
+    ["kv", "CVEs", "Java4Shell, PwnEscape, eMudhra"],
+    ["kv", "Blog", "sarvadnya.hashnode.dev"]
+  ]
+}
